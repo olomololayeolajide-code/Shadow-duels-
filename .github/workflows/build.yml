@@ -11,7 +11,7 @@ jobs:
       - name: Unzip project
         run: |
           command -v unzip || (apt-get update -qq && apt-get install -y -qq unzip)
-          unzip -q Shadow_Duels_Godot_Project_v5.zip
+          unzip -q ./*.zip
       - name: Prepare Godot
         run: |
           mkdir -p "$HOME/.local/share/godot/export_templates" "$HOME/.config/godot"
